@@ -4,7 +4,7 @@ Welcome to the efi-catalina wiki!
 
 Welcome to the efi-high-sierra wiki! Craft a perfect Hackintosh for daily used.
 
-![My Asus X45C Hackintosh](https://raw.githubusercontent.com/ipang-dwi/efi-catalina/master/v3/1.png)
+![My Asus X45C Hackintosh](https://raw.githubusercontent.com/ipang-dwi/efi-catalina/master/img/v3/1.png)
 
 > masih dalam proses penulisan yak, jadi bila ada yang belum lengkap atau sempurna, harap dimaklumi.. meskipun untuk membangun Hackintosh PC/Laptop, namun akan disarankan memakai tools dan kext yang free dan opensource..
 
