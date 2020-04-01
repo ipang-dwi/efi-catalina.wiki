@@ -11,7 +11,7 @@ Welcome to the efi-high-sierra wiki! Craft a perfect Hackintosh for daily used.
 Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba menginstall Mac OS High Sierra pada PC/Laptop non Apple. Bisa juga diterapkan pada versi sebelum, maupun sesudahnya, semua langkah-langkahnya sama. Hanya perlu penyesuaian kextnya saja.
 
 **Pra Install**
-* Pastikan PC/Laptop kamu memenuhi [Minimum Requirements](https://github.com/ipang-dwi/efi-high-sierra/wiki/Minimum-Requirements). Pada repo ini, dipergunakan media laptop Asus X45C.
+* Pastikan PC/Laptop kamu memenuhi [Minimum Requirements](https://support.apple.com/en-us/HT210222). Pada repo ini, dipergunakan media laptop Asus X45C.
 * Download installer MacOS yang sudah include clover bootloader di [sini](https://mirrors.dtops.cc/iso/MacOS/daliansky_macos/10.13/). Dan buat bootable USB dengan flashdisk minimal 8GB, dengan menggunakan [Transmac](https://www.acutesystems.com/scrtm.htm). Caranya baca [di sini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Cara-create-bootable-installer-MacOS-dengan-Transmac).
 * Replace isi dari partisi EFI dengan file release EFI dari repo ini.
 * Buat file config untuk Clover dengan [cara ini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Membuat-file-config.plist-untuk-Clover).
