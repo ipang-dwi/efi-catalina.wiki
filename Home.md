@@ -2,11 +2,13 @@ Welcome to the efi-catalina wiki!
 
 [![FIRSTPLATO](https://www.firstplato.com/img/logo.png)](https://www.firstplato.com)
 
-Welcome to the efi-high-sierra wiki! Craft a perfect Hackintosh for daily used.
+Welcome to the efi-catalina wiki! Craft a perfect Hackintosh for daily used. By [ipang-dwi](https://wwww.firstplato.com)
+
+> We still fight Covid-19 in Indonesia and around the world, together we can passed it..
 
 ![My Asus X45C Hackintosh](https://raw.githubusercontent.com/ipang-dwi/efi-catalina/master/img/v3/2.png)
 
-> masih dalam proses penulisan yak, jadi bila ada yang belum lengkap atau sempurna, harap dimaklumi.. meskipun untuk membangun Hackintosh PC/Laptop, namun akan disarankan memakai tools dan kext yang free dan opensource..
+> masih dalam proses penulisan yak, jadi bila ada yang belum lengkap atau sempurna, harap dimaklumi.. meskipun untuk membangun Hackintosh PC/Laptop, namun sangat disarankan memakai tools dan kext yang free dan opensource..
 
 Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba menginstall Mac OS High Sierra pada PC/Laptop non Apple. Bisa juga diterapkan pada versi sebelum, maupun sesudahnya, semua langkah-langkahnya sama. Hanya perlu penyesuaian kextnya saja.
 
