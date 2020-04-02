@@ -38,7 +38,7 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 * Untuk menggunakan tombol F5 dan F6, sebagai tombol Brightness Up and Down, [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Remapping-tombol-Brightness-Up-and-Down-di-MacOS).
 * Untuk mengaktifkan Audio [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Mengaktifkan-Audio-dengan-AppleALC-di-MacOS).
 * Untuk mengakses dan transfer data ke perangkat Android di MacOS, [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/File-transfer-Android-di-MacOS).
-* Terbiasa memakai Windows atau Linux, <a href="https://github.com/ipang-dwi/efi-high-sierra/wiki/Nyamankan-diri-di-MacOS" target="blank">lakukan ini</a> agar kalian nyaman di MacOS.
+* Terbiasa memakai Windows atau Linux, [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Nyamankan-diri-di-MacOS) agar kalian nyaman di MacOS.
 * [Install Al Qur'an Digital di MacOSX](https://github.com/ipang-dwi/efi-high-sierra/wiki/Al-Qur'an-Digital-di-MacOSX-dengan-xCHM)
 
 Logs :
