@@ -39,7 +39,7 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 * Untuk mengaktifkan Audio [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Mengaktifkan-Audio-dengan-AppleALC-di-MacOS).
 * Untuk mengakses dan transfer data ke perangkat Android di MacOS, [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/File-transfer-Android-di-MacOS).
 * Terbiasa memakai Windows atau Linux, [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Nyamankan-diri-di-MacOS) agar kalian nyaman di MacOS.
-* [Install Al Qur'an Digital di MacOSX](https://github.com/ipang-dwi/efi-high-sierra/wiki/Al-Qur'an-Digital-di-MacOSX-dengan-xCHM)
+* [Install Al Qur'an Digital di MacOSX](https://github.com/ipang-dwi/efi-catalina/wiki/Al-Qur'an-Digital-di-MacOSX-dengan-xCHM)
 
 Logs :
 - 10.15.1 : https://github.com/ipang-dwi/efi-catalina/wiki/10.15.1
