@@ -42,6 +42,7 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 * [Install Al Qur'an Digital di MacOSX](https://github.com/ipang-dwi/efi-catalina/wiki/Al-Qur'an-Digital-di-MacOSX-dengan-xCHM)
 
 Logs :
+- Now on 10.15.3
 - 10.15.1 : https://github.com/ipang-dwi/efi-catalina/wiki/10.15.1
 
 [![FIRSTPLATO](https://www.firstplato.com/img/logo.png)](https://www.firstplato.com)
