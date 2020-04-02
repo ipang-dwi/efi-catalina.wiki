@@ -1,0 +1,3 @@
+Sebenarnya pada file EFI repo ini, telah disertakan Kext untuk Wifi Atheros AR9485. Namun bila dibutuhkan secara terpisah, kamu bisa mendownloadnya di [sini](https://github.com/ipang-dwi/efi-catalina/releases/tag/ar9485). Dan tinggal copas hasil download kext nya ke dalam folder EFI/Clover/Kext/Other/, dan pastikan untuk memakai Clover versi terbaru. Karena kext ini sudah bisa diinject langsung tanpa perlu melakukan inject ke system OSX..
+
+> Happy Hackintoshing... :)
