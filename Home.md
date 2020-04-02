@@ -15,6 +15,7 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 * Download installer MacOS yang sudah include clover bootloader di [sini](https://mirrors.dtops.cc/iso/MacOS/daliansky_macos/) atau dari forum olarila di [sini](https://drive.google.com/file/d/1rzDkuTmDFJO8cpSaMyG6drfXjS1Ai-My/view). Dan buat bootable USB dengan flashdisk minimal 16GB, bisa dengan menggunakan [Transmac](https://www.acutesystems.com/scrtm.htm) atau [Etcher](https://www.balena.io/etcher/). Caranya baca [di sini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Cara-create-bootable-installer-MacOS-dengan-Transmac) yang menggunakan Transmac, dan [di sini]() yang menggunakan Etcher.
 * Replace isi dari partisi EFI dengan file EFI dari [sini](https://www.olarila.com/topic/5676-folders-for-all-chipsets-clover-and-opencore/). Sesuaikan sama chipset yang dipakai yaa.
 * Buat file config untuk Clover dengan [cara ini](https://github.com/ipang-dwi/efi-catalina/wiki/Membuat-file-config.plist-untuk-Clover).
+* Pastikan di dalam folder EFI/Clover/ACPI/Patched/ ada file ini SSDT-EC.aml, jika tidak ada, download dan pastekan di folder tersebut dari [sini](https://github.com/ipang-dwi/efi-catalina/raw/master/EFI/EFI/CLOVER/ACPI/patched/SSDT-EC.aml).
 * Untuk mempercepat proses installasi [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Essential-Kext).
 * Disable secure boot pada BIOS/UEFI, dan boot dari USB.
 
