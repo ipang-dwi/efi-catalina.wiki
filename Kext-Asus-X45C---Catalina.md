@@ -15,6 +15,6 @@ Detail semua Kext yang dipakai pada Asus X45C - High Sierra 10.13.6
 * WhateverGreen.kext : AIO vga include Intel, NVidia dan AMD Radeon
 
 **Inject pada S/L/E (Syetem/Library/Extension) dan L/E (Library/Extension)**
-> Bisa diinject dengan Kext Injector kesayangan kamu seperti Hackintool, Kext Utility, Kext Wizard, dll.
+> Bisa diinject dengan Kext Injector kesayangan kamu seperti Hackintool, Kext Utility, Kext Wizard, dll. Pastikan untuk mematikan SIP terlebih dahulu.
 
 * [Intel HD 3000 IGPU Patch](https://github.com/chris1111/Legacy-Video-patch)  
