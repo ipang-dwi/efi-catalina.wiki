@@ -13,7 +13,7 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 **Pra Install**
 * Pastikan PC/Laptop kamu memenuhi [Minimum Requirements](https://support.apple.com/en-us/HT210222). Pada repo ini, dipergunakan media laptop Asus X45C.
 * Download installer MacOS yang sudah include clover bootloader di [sini](https://mirrors.dtops.cc/iso/MacOS/daliansky_macos/) atau dari forum olarila di [sini](https://drive.google.com/file/d/1rzDkuTmDFJO8cpSaMyG6drfXjS1Ai-My/view). Dan buat bootable USB dengan flashdisk minimal 16GB, bisa dengan menggunakan [Transmac](https://www.acutesystems.com/scrtm.htm) atau [Etcher](https://www.balena.io/etcher/). Caranya baca [di sini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Cara-create-bootable-installer-MacOS-dengan-Transmac) yang menggunakan Transmac, dan [di sini]() yang menggunakan Etcher.
-* Replace isi dari partisi EFI dengan file release EFI dari repo ini.
+* Replace isi dari partisi EFI dengan file EFI dari [sini](https://www.olarila.com/topic/5676-folders-for-all-chipsets-clover-and-opencore/).
 * Buat file config untuk Clover dengan [cara ini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Membuat-file-config.plist-untuk-Clover).
 * Untuk mempercepat proses installasi <a href="https://github.com/ipang-dwi/efi-high-sierra/wiki/Essential-Kext" target="blank">lakukan ini</a>.
 * Disable secure boot pada BIOS/UEFI, dan boot dari USB.
