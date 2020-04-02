@@ -33,7 +33,7 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 * Install DPCI Manager, untuk mengetahui semua detail setiap hardware yang kamu pakai.
 * Silahkan install satu-satu kext yang dibutuhkan sesuai dengan vendor dan type hardware yang kamu pakai, search kextnya di Google, atau bisa juga tanya di grup FB [Forum Hackintosh Indonesia](https://www.facebook.com/groups/259810757548439/).
 * Kext apa saja yang dipakai di Asus X45C bisa dilihat [di sini](https://github.com/ipang-dwi/efi-catalina/wiki/Kext-Asus-X45C---Catalina).
-* Untuk mengaktifkan Wifi Atheros AR9485 pada Asus X45C <a href="https://github.com/ipang-dwi/efi-high-sierra/wiki/Mengaktifkan-Wifi-Atheros-AR9485-di-MacOS-High-Sierra-10.13.6---FullSpeed" target="blank">lakukan ini</a>.
+* Untuk mengaktifkan Wifi Atheros AR9485 pada Asus X45C [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Mengaktifkan-Wifi-Atheros-AR9485-di-MacOS-Catalina-FullSpeed).
 * Untuk mengaktifkan Backlight atau setting brightness [lakukan ini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Mengaktifkan-Backlight-atau-setting-brightness).
 * Untuk menggunakan tombol F5 dan F6, sebagai tombol Brightness Up and Down, [lakukan ini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Remapping-tombol-Brightness-Up-and-Down-di-MacOS).
 * Untuk mengaktifkan Audio [lakukan ini](https://github.com/ipang-dwi/efi-high-sierra/wiki/Mengaktifkan-Audio-dengan-AppleALC-di-MacOS).
