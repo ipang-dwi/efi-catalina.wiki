@@ -4,7 +4,7 @@ Welcome to the efi-catalina wiki!
 
 Welcome to the efi-catalina wiki! Craft a perfect Hackintosh for daily used. By [ipang-dwi](https://wwww.firstplato.com)
 
-> We still fight Covid-19 in Indonesia and around the world, together we can passed it..
+> Kita masih berusaha bertahan dari Covid-19 di Indonesia dan negara lainnya, bersama kita bisa melewati ini..
 
 ![My Asus X45C Hackintosh](https://raw.githubusercontent.com/ipang-dwi/efi-catalina/master/img/v3/2.png)
 
@@ -23,10 +23,10 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 
 **Install**
 * Lakukan proses installasi pada PC/Laptop.
-* Karena versi yang dipakai ini adalah versi 10.13.6, maka secara otomatis format yang dipakai untuk partisinya adalah APFS. Meski pada saat installasi, kamu memilih jenis partisi HFS+, tetap akan diformat APFS oleh installernya. 
+* Karena versi yang dipakai ini adalah versi 10.15, maka secara otomatis format yang dipakai untuk partisinya adalah APFS. Jadi saat kamu memilih jenis partisi lain, tetap akan diformat APFS oleh installernya. 
 * Saat installasi pastikan untuk tidak terkoneksi dengan internet, dan tidak perlu setup jaringan, baik LAN maupun WAN.
-* Saat create user baru, masukkan password 1 karakter saja. Fungsinya agar saat butuh installasi kext atau app, atau akses lain yang memerlukan password, tidak ribet ketik panjang-panjang. Tapi setelah setup selesai, bisa diganti password sepanjang-panjangnya.
-* Jika ada message warning atau error, atau terhenti di tengah jalan ketika installasi, silahkan post masalahnya di grup [FB Forum Hackintosh Indonesia](https://www.facebook.com/groups/259810757548439/).
+* Saat create user baru, masukkan password 4 karakter saja. Fungsinya agar saat butuh installasi kext atau app, atau akses lain yang memerlukan password, tidak ribet ketik panjang-panjang. Tapi setelah setup selesai, bisa diganti password sepanjang-panjangnya.
+* Jika ada message warning atau error, atau terhenti di tengah jalan ketika installasi, silahkan post masalahnya di grup [FB Forum Hackintosh Indonesia](https://www.facebook.com/groups/259810757548439/), bisa tag @ipang dwi agar saya response. *saya response jika lagi tidak crowded yaa.
 
 **Pasca Install**
 * Setelah proses installasi selesai, saatnya menginstall semua kext yang diperlukan.
