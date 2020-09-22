@@ -1,0 +1,1 @@
+Patch IGPU Intel HD3000 VRAM 2GB, cara ini hanya bisa dipergunakan untuk Laptop atau PC yang mempergunakan IGPU Intel HD3000, dengan minimal RAM 8GB. Silahkan download installernya di sini, yang telah saya build dan patch, dari repository om chris1111.
