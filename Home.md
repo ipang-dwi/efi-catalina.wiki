@@ -50,6 +50,7 @@ Feel free to reach me on :
 - https://firstplato.com
 - email : admin@firstplato.com
 - WhatsApp : 0856-48587-856
+- Yang area Sidoarjo dan sekitarnya, bisa main ke tempat saya bila mau sharing atau butuh bantuan untuk install hackintoshnya.. :)
 
 [![FIRSTPLATO](https://www.firstplato.com/img/logo.png)](https://www.firstplato.com)
 
