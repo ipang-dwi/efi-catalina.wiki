@@ -46,6 +46,11 @@ Logs :
 - 10.15.3 : https://github.com/ipang-dwi/efi-catalina/wiki/10.15.3
 - 10.15.1 : https://github.com/ipang-dwi/efi-catalina/wiki/10.15.1
 
+Feel free to reach me on :
+- https://firstplato.com
+- email : admin@firstplato.com
+- WhatsApp : 0856-48587-856
+
 [![FIRSTPLATO](https://www.firstplato.com/img/logo.png)](https://www.firstplato.com)
 
 > Happy Hackintoshing... :)
