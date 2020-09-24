@@ -1,0 +1,1 @@
+Untuk menginstall kext INtel HD 3000 bisa dengan mempergunakan aplikasi Legacy Video Patch dari Om Chris1111. Silahkan download filenya yang di https://github.com/ipang-dwi/efi-catalina/releases/tag/09.20. Atau bila ingin melakukan compile sendiri, bisa langsung ke repo Om Chris1111 di https://github.com/chris1111/Legacy-Video-patch.
