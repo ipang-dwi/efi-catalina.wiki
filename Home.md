@@ -33,6 +33,7 @@ Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba mengins
 * Install DPCI Manager, untuk mengetahui semua detail setiap hardware yang kamu pakai. Karena setiap hardware memerlukan kext yang sesuai untuk bisa berjalan dengan baik.
 * Silahkan install satu per satu kext yang dibutuhkan sesuai dengan vendor dan type hardware yang kamu pakai, search kextnya di Google, atau bisa juga tanya di grup FB [Forum Hackintosh Indonesia](https://www.facebook.com/groups/259810757548439/).
 * Kext apa saja yang dipakai di Asus X45C ini, bisa dilihat [di sini](https://github.com/ipang-dwi/efi-catalina/wiki/Kext-Asus-X45C---Catalina).
+* Untuk mengaktifkan IGPU atau VGA Intel HD 3000 [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Install-Kext-Intel-HD-3000).
 * Untuk mengaktifkan Wifi Atheros AR9485 pada Asus X45C [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Mengaktifkan-Wifi-Atheros-AR9485-di-MacOS-Catalina-FullSpeed).
 * Untuk mengaktifkan Backlight atau setting brightness [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Mengaktifkan-Backlight-atau-setting-brightness).
 * Untuk menggunakan tombol Alt+F5 dan Alt+F6, sebagai tombol Brightness Up and Down, [lakukan ini](https://github.com/ipang-dwi/efi-catalina/wiki/Remapping-tombol-Brightness-Up-and-Down-di-MacOS).
