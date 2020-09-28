@@ -10,7 +10,7 @@ Welcome to the efi-catalina wiki! Craft a perfect Hackintosh for daily used. By 
 
 > masih dalam proses penulisan yak, jadi bila ada yang belum lengkap atau sempurna, harap dimaklumi.. meskipun untuk membangun Hackintosh PC/Laptop, namun sangat disarankan memakai tools dan kext yang free dan opensource..
 
-Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba menginstall Mac OS High Sierra pada PC/Laptop non Apple. Bisa juga diterapkan pada versi sebelum, maupun sesudahnya, semua langkah-langkahnya sama. Hanya perlu penyesuaian kextnya saja.
+Repo ini dibuat untuk memudahkan bagi yang ingin mempelajari dan mencoba menginstall Mac OS Catalina pada PC/Laptop non Apple. Bisa juga diterapkan pada versi sebelum, maupun sesudahnya, semua langkah-langkahnya sama. Hanya perlu penyesuaian kextnya saja.
 
 **Pra Install**
 * Pastikan PC/Laptop kamu memenuhi [Minimum Requirements](https://support.apple.com/en-us/HT210222). Pada repo ini, dipergunakan media laptop Asus X45C.
